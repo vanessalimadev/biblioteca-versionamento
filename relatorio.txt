@@ -1,0 +1,3 @@
+Relatório 01/05/26
+Total de livros: 2
+Total de usuários: 2
