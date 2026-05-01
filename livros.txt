@@ -1,5 +1,5 @@
-Dom Casmurro - Machado de Assis - 1899 
-O Cortiço - Aluísio Azevedo - 1890
-O Hobbit - J.R.R. Tolkien - 1937
-Alice no País das Maravilhas - Lewis Carroll - 1865
-Alice Através do Espelho - Lewis Carroll - 1871 
+Dom Casmurro - Machado de Assis - 1899 - Romance
+O Cortiço - Aluísio Azevedo - 1890 - Romance
+O Hobbit - J.R.R. Tolkien - 1937 - Fantasia
+Alice no País das Maravilhas - Lewis Carroll - 1865 - Fantasia
+Alice Através do Espelho - Lewis Carroll - 1871 - Fantasia
